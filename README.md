@@ -1,11 +1,13 @@
-# ECOMMERCE MICROSERVICES
+# E-Commerce Microservices Platform
 
-This repository hosts a sample **e-commerce platform** demonstrating a **microservices architecture** using multiple **Go services** alongside a **Python-based Recommender service**. The project showcases:
+A production-ready **e-commerce platform** built with a modern **microservices architecture**. This project demonstrates enterprise-level implementation of:
 
-- gRPC communication between services
-- Kafka-based event streaming pipeline
-- A unified GraphQL API gateway for clients
-- Elasticsearch integration for product search
+- Service mesh with gRPC inter-service communication
+- Event-driven architecture using Apache Kafka
+- GraphQL API gateway for unified client access
+- Elasticsearch-powered product search and cataloging
+- ML-based product recommendations with Python
+- Container orchestration with Docker Compose
 
 ---
 
@@ -97,8 +99,8 @@ Before running the project, ensure you have the following installed:
 ### 📥 Clone the Repository
 
 ```bash
-  git clone https://github.com/rasadov/EcommerceAPI.git
-  cd ecommercemicroservices
+git clone https://github.com/tigriscloud/go-ecommerce-api.git
+cd go-ecommerce-api
 ```
 
 ---
@@ -129,11 +131,8 @@ This will start:
 
 Once everything is running, open your browser to:
 
-- **GraphQL API endpoint**:  
-  [http://localhost:8080/graphql](http://localhost:8080/graphql)
-
-- **GraphQL Playground (interactive testing)**:  
-  [http://localhost:8080/playground](http://localhost:8080/playground)
+- **GraphQL API endpoint**: `http://localhost:8080/graphql`
+- **GraphQL Playground**: `http://localhost:8080/playground`
 
 ---
 
@@ -235,12 +234,16 @@ Commit and push your changes
 
 Open a Pull Request
 
-## 👤 Author
+## � Contributing
 
-**Rauf Asadov**  
-GitHub: [@rasadov](https://github.com/rasadov)  
-LinkedIn: [Rauf Asadov](https://www.linkedin.com/in/rauf-asadov/)  
-Email: raufasadov23@gmail.com
+Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
 
-## 🪪 License
-This project is licensed under the Apache License 2.0.
+1. Fork the Project
+2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the Branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 📝 License
+
+This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
